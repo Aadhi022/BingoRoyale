@@ -8,12 +8,7 @@ const { GameManager } = require('./src/gameManager');
 
 const app = express();
 const server = http.createServer(app);
-const allowedOrigin = process.env.CLIENT_ORIGIN || '*';
 const io = new Server(server, {
-  cors: {
-    origin: allowedOrigin,
-    methods: ['GET', 'POST'],
-  },
   pingInterval: 10_000,
   pingTimeout: 8_000,
 });
