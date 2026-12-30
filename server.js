@@ -15,6 +15,7 @@ const io = new Server(server, {
 
 const gameManager = new GameManager(io);
 
+app.use('/.well-known', express.static(path.join(__dirname, 'public', '.well-known')));
 app.use(express.static(path.join(__dirname, 'public')));
 
 app.get('/health', (_req, res) => {

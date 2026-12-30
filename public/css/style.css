@@ -2155,3 +2155,100 @@ body {
     height: calc(100% - 24px);
   }
 }
+
+/* ============ TOUCH, SAFE-AREA & MOBILE POLISH ============ */
+button,
+.cell,
+.btn,
+.icon-btn,
+.react-btn,
+.avatar-option,
+.inspect-tab,
+.header-room-pill {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.app-header {
+  padding-top: max(12px, env(safe-area-inset-top));
+  padding-left: max(20px, env(safe-area-inset-left));
+  padding-right: max(20px, env(safe-area-inset-right));
+}
+
+.app-main {
+  padding-bottom: max(28px, calc(16px + env(safe-area-inset-bottom)));
+}
+
+.chat-drawer {
+  padding-top: env(safe-area-inset-top);
+}
+
+.chat-form {
+  padding-bottom: max(14px, calc(10px + env(safe-area-inset-bottom)));
+}
+
+.toast-container {
+  bottom: max(18px, calc(12px + env(safe-area-inset-bottom)));
+}
+
+@media (max-width: 760px) {
+  .text-input,
+  .chat-input {
+    font-size: 16px;
+  }
+
+  .setup-stage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .setup-side {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .setup-tools {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  #setup-ready-btn {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-header {
+    padding-top: max(10px, env(safe-area-inset-top));
+    padding-left: max(12px, env(safe-area-inset-left));
+    padding-right: max(12px, env(safe-area-inset-right));
+  }
+
+  .setup-header .view-title {
+    font-size: 1.28rem;
+  }
+
+  .setup-header .view-desc {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .header-room-pill .pill-label {
+    display: none;
+  }
+
+  .header-room-pill {
+    padding: 5px 10px;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+}
