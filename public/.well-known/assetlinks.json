@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.onrender.bingoroyale.twa",
+      "sha256_cert_fingerprints": [
+        "6C:DE:8C:8C:67:04:2E:8B:22:ED:F0:7F:3C:E5:81:19:1E:AE:0F:C5:1F:62:CC:E8:E0:7F:04:AC:4D:26:C3:0C"
+      ]
+    }
+  }
+]
